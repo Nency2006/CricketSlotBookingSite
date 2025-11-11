@@ -1,0 +1,9 @@
+this._s=this._s||{};(function(_){var window=this;
+try{
+_.t("GFartf");
+var F9f=_.x("GFartf");var G9f=class extends _.ng{constructor(a){super(a.Oa);this.oa=this.getRoot().hasClass("isActive");this.Aa=this.Ha("vyyg5");this.Ca=_.qs(this).Vq().Ec(function(){const b=this.getRoot();this.oa?b.addClass("isActive"):b.addClass("sf4e6b");this.oa&&this.Aa.Zb(_.Dl(b.getData("loadingmessage"),""));this.oa||setTimeout(this.Ba.bind(this),500)}).build();this.Ea=_.qs(this).Ec(()=>{const b=this.getRoot();b.hasClass("sf4e6b")&&(b.removeClass("sf4e6b"),this.oa||b.removeClass("isActive"),this.Aa.Zb(""),this.trigger("ZYIfFd"))}).build()}isActive(){return this.oa}setActive(a){this.oa=
+a;this.Ca()}Da(a){const b=a.data.ohb;switch(a.data.name){case "data-active":this.setActive(b=="true")}}Ba(){this.Ea()}};G9f.prototype.$wa$kWijWc=function(){return this.Ba};G9f.prototype.$wa$dyRcpb=function(){return this.Da};G9f.prototype.$wa$qs41qe=function(){return this.isActive};_.es(F9f,G9f);
+_.v();
+}catch(e){_._DumpException(e)}
+})(this._s);
+// Google Inc.

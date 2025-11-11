@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+:root {
+    --accent: #FF6B00;
+    --dark: #072B2A;
+    --muted: #6c757d;
+    --bg: #f6fbfb;
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    font-family: Inter, system-ui, Arial, sans-serif;
+    background: var(--bg);
+    color: #112;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none
+}
+
+.navbar {
+    background: #fff;
+    border-bottom: 1px solid #eef2f3
+}
+
+.brand {
+    font-weight: 700;
+    color: var(--dark);
+    display: flex;
+    align-items: center;
+    gap: 10px
+}
+
+.brand img {
+    height: 90px;
+    width: 90px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.hero {
+    background: linear-gradient(90deg, rgba(7, 43, 42, 0.03), rgba(255, 255, 255, 0));
+    padding: 48px 0
+}
+
+.searchbar {
+    background: #fff;
+    padding: 14px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(15, 40, 39, 0.04);
+    border: 1px solid #eef2f3
+}
+
+.card-box {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #eef2f3;
+    background: #fff
+}
+
+.card-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover
+}
+
+.card-body {
+    padding: 14px
+}
+
+.location {
+    color: var(--muted);
+    font-size: 0.9rem
+}
+
+.price {
+    font-weight: 700;
+    color: var(--dark)
+}
+
+.btn-accent {
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap
+}
+
+.footer {
+    padding: 30px 0;
+    text-align: center;
+    color: #666
+}
+
+.venue-gallery img {
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 8px
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px
+}
+
+.badge-spot {
+    background: #e6f7f0;
+    color: #0b6b5a;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem
+}
+
+@media (max-width:768px) {
+    .hero {
+        padding: 28px 0
+    }
+
+    .card-box img {
+        height: 160px
+    }
+}
